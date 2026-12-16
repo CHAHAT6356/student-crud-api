@@ -3,6 +3,7 @@ pipeline {
     agent any
 
     stages {
+
         stage('Checkout') {
             steps {
                 git branch: 'main',
@@ -12,7 +13,7 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'python -m pip install -r requirements.txt'
+                bat '"C:/Users/NIKUNJ MAKWANA/AppData/Local/Programs/Python/Python312/python.exe" -m pip install -r requirements.txt'
             }
         }
 
